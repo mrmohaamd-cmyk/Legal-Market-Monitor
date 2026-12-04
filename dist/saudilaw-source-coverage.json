@@ -1,7 +1,7 @@
 {
   "schema": "saudilaw-source-coverage/v1",
-  "generated_at": "2026-12-04T08:01:30.590Z",
-  "expires_at": "2026-12-04T20:01:30.590Z",
+  "generated_at": "2026-12-04T20:58:29.648Z",
+  "expires_at": "2026-12-05T08:58:29.648Z",
   "publication_enabled": false,
   "accepted": [],
   "entries": [
@@ -46,19 +46,19 @@
       "translation_status": "pending",
       "source_status": "verified",
       "reason": null,
-      "checked_at": "2026-12-04T08:01:30.122Z",
-      "expires_at": "2026-12-04T20:01:30.590Z",
+      "checked_at": "2026-12-04T20:58:29.205Z",
+      "expires_at": "2026-12-05T08:58:29.648Z",
       "application_result": "form_available",
       "draft": {
-        "text": "**العربية**\n\nفرصة لطلاب القانون الملتحقين حاليًا بجامعة معترف بها، مع سجل أكاديمي قوي وإجادة العربية والإنجليزية تحدثًا وقراءةً وكتابةً. يشترط امتلاك حق العمل في السعودية طوال مدة التدريب. يشمل التدريب خبرة عملية وبحثًا قانونيًا مع دعم وإرشاد من الفريق.\n\nالموعد النهائي والمدة والمكافأة: غير مذكورة في الإعلان.\n\nنموذج التقديم العام متاح مع اختيار «Student Intern»؛ لم يُرسل أي طلب.\n\n**English**\n\nAn opportunity for current law students at a recognised university, with a strong academic record and spoken, reading and written proficiency in Arabic and English. Applicants must have the right to work in Saudi Arabia throughout the internship. The placement includes practical experience and legal research with team support and guidance.\n\nDeadline, duration and compensation: not stated in the advert.\n\nThe public application form has Student Intern selected; no application was submitted.\n\n[التفاصيل / Details](https://www.segal.com.sa/en/careers/jobs/student-intern) · [التقديم / Apply](https://www.segal.com.sa/en/careers/apply?job=student-intern)\n\nالتحقق / Checked: 2026-12-04T08:01:30.122Z",
+        "text": "**العربية**\n\nفرصة لطلاب القانون الملتحقين حاليًا بجامعة معترف بها، مع سجل أكاديمي قوي وإجادة العربية والإنجليزية تحدثًا وقراءةً وكتابةً. يشترط امتلاك حق العمل في السعودية طوال مدة التدريب. يشمل التدريب خبرة عملية وبحثًا قانونيًا مع دعم وإرشاد من الفريق.\n\nالموعد النهائي والمدة والمكافأة: غير مذكورة في الإعلان.\n\nنموذج التقديم العام متاح مع اختيار «Student Intern»؛ لم يُرسل أي طلب.\n\n**English**\n\nAn opportunity for current law students at a recognised university, with a strong academic record and spoken, reading and written proficiency in Arabic and English. Applicants must have the right to work in Saudi Arabia throughout the internship. The placement includes practical experience and legal research with team support and guidance.\n\nDeadline, duration and compensation: not stated in the advert.\n\nThe public application form has Student Intern selected; no application was submitted.\n\n[التفاصيل / Details](https://www.segal.com.sa/en/careers/jobs/student-intern) · [التقديم / Apply](https://www.segal.com.sa/en/careers/apply?job=student-intern)\n\nالتحقق / Checked: 2026-12-04T20:58:29.205Z",
         "title": "سجال للمحاماة — طالب متدرب، الرياض | Segal Law Firm — Student Intern, Riyadh"
       },
-      "draft_sha256": "a4b4bc5a5e9394a1b66d06ed0de0e6b531db2566431a133cac34f9f4ba22046a",
+      "draft_sha256": "3ac0cdcbaf0de46169cda10af74e987ffca16b80f17079f25239cbb33f6cc676",
       "proofs": [
         {
           "bodyBytes": 9350,
           "bodySha256": "060ca6246db61e11a9a207007b52713f84cd81b304114fe154c65f366a1073cf",
-          "checkedAt": "2026-12-04T08:01:30.122Z",
+          "checkedAt": "2026-12-04T20:58:29.205Z",
           "finalUrl": "https://www.segal.com.sa/en/careers/jobs/student-intern",
           "kind": "browser_dom",
           "status": 200,
@@ -67,7 +67,7 @@
         {
           "bodyBytes": 9603,
           "bodySha256": "d25c30ff71255e1751cbe4bff0b3c0c2b1d44d57fce66eaee8b17e5cc9ddab69",
-          "checkedAt": "2026-12-04T08:01:30.579Z",
+          "checkedAt": "2026-12-04T20:58:29.638Z",
           "finalUrl": "https://www.segal.com.sa/en/careers/apply?job=student-intern",
           "kind": "browser_dom",
           "status": 200,
@@ -168,5 +168,5 @@
       "recordSha256": "e5c8d119c5dfbb1edea4f30e4d3ecc0627ac332670866c284bebc675cd5822b6"
     }
   ],
-  "sha256": "2db8bcd2137a5ab35cf5df393852f86794f9af78d9ec045ba671eeb5af15afdf"
+  "sha256": "1557a1cf7b0a611bc984c7170127f898af024504d1cf2f37547ee2ef7e3e8eae"
 }
