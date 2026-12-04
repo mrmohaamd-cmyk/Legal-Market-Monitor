@@ -3,60 +3,10 @@
   "catalogue_version": "saudilaw-upstream-v1",
   "publication_enabled": false,
   "accepted": [],
-  "upstream_sha256": "c3727fdb733af578720f7ccdcf9a9875c657378cce0cb114affa6afb67ba19ec",
-  "generated_at": "2026-12-03T07:41:04.910Z",
-  "expires_at": "2026-12-03T19:41:03.702Z",
-  "candidates": [
-    {
-      "record_id": "white-case-saudi-law-trainee-2027",
-      "identity": "white-case:saudi-law-trainee:2027-03",
-      "semantic_sha256": "a8d8e788facf5ccce657eb4cec50aca98099e23f3dae3854e7bd6f9674b85f3a",
-      "translation_sha256": "5c170396c18c8bc5db285af0dd8ed4b1f7f5c76127d9cfe24d08ce779a8a7cfd",
-      "translation_status": "pending",
-      "content": {
-        "content_sha256": "2052688000f407600da8b683dd9fd30f9d5d3f6d44e355a6eb78d85d9c110fc0",
-        "fact_ids": [
-          "role",
-          "location",
-          "intake",
-          "work",
-          "llb",
-          "gpa",
-          "language",
-          "llm",
-          "unknown",
-          "deadline",
-          "entry",
-          "notice"
-        ],
-        "text": "**العربية**\n\nالرياض، المملكة العربية السعودية\n\n- بداية البرنامج: مارس 2027.\n- بحث قانوني ومراجعة مستندات واجتماعات وعمل بإشراف مهني عبر أقسام التدريب.\n- بكالوريوس قانون من جامعة سعودية، والسعي للحصول على ترخيص مزاولة المحاماة في السعودية.\n- الحد الأدنى للمعدل: 3.5 من 4.0 أو 4.5 من 5.0.\n- العربية لغة أم مع إجادتها تحدثًا وكتابةً.\n- الالتزام بمسار مهني قانوني دولي، بما فيه الحصول على درجة ماجستير في القانون وفق وصف جهة العمل «international LLM» قبل النظر في الانتقال إلى وظيفة محامٍ مشارك. الانتقال غير مضمون.\n- نمط العمل والراتب ومدة البرنامج غير محددة في هذه البيانات المراجعة.\n- آخر موعد معلن: 8 يناير 2027. وقت الإغلاق والمنطقة الزمنية غير محددين.\n- تم التحقق من نموذج إدخال البريد الإلكتروني العام فقط؛ لم يتم اختبار تسجيل الدخول أو اختيار البرنامج بعد الدخول أو إرسال طلب.\n- ملخص آلي لبيانات جهة العمل. قد تتغير الإتاحة؛ التقديم لدى جهة العمل مباشرة، والبوت لا يستقبل طلبات أو بيانات المتقدمين.\n\n**English**\n\nRiyadh, Saudi Arabia\n\n- Programme intake: March 2027.\n- Legal research, document checking, meetings and supervised work across training seats.\n- LLB from a Saudi university; seeking a Saudi licence to practise.\n- Minimum GPA: 3.5/4.0 or 4.5/5.0.\n- Native Arabic, fluent in writing and speech.\n- Commitment to an international legal career, including an international LLM before associate consideration. Progression is not guaranteed.\n- Work model, pay and programme duration are not specified in these reviewed facts.\n- Advertised application deadline: 8 January 2027. Closing time and timezone are unspecified.\n- Only the public email-entry form was checked; authentication, programme selection after login and submission were not tested.\n- Automated summary of employer information. Availability may change; apply directly to the employer. The bot does not accept applications or collect applicant information.\n\n[التقديم / Apply](https://whitecase.grad.allhires.com/app/) | [المصدر / Source](https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program)\n\nوقت التحقق / Checked: 2026-12-03T07:41:03.702Z\n\nالمرجع / Reference: white-case-saudi-law-trainee-2027",
-        "title": "[تدريب | Trainee] White & Case — برنامج التدريب في القانون السعودي لعام 2027 / Saudi Law Trainee Program 2027"
-      },
-      "evidence": {
-        "checked_at": "2026-12-03T07:41:03.702Z",
-        "expires_at": "2026-12-03T19:41:03.702Z",
-        "application_result": "login_required",
-        "provenance": [
-          {
-            "request_url": "https://whitecase.grad.allhires.com/app/",
-            "final_url": "https://whitecase.grad.allhires.com/app/",
-            "status": 200,
-            "checked_at": "2026-12-03T07:41:03.702Z",
-            "body_sha256": "a2ed8b3eb3ab0afdc628438dc9f839c4ad971da2a2e759bc7c1c3ae936bedbee",
-            "body_bytes": 15237
-          },
-          {
-            "request_url": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program",
-            "final_url": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program",
-            "status": 200,
-            "checked_at": "2026-12-03T07:41:03.702Z",
-            "body_sha256": "dfa7e19a9e9e3dbe748c1e9a5193555d7acf7cecfa8ffd360f0fce615c9b9a45",
-            "body_bytes": 159156
-          }
-        ]
-      }
-    }
-  ],
+  "upstream_sha256": "51de3fb1a315d34fe4e00860665d97eb492cb94ae988ed9f35a589f4acaf37c3",
+  "generated_at": "2026-12-04T07:59:57.281Z",
+  "expires_at": "2026-12-04T19:59:57.281Z",
+  "candidates": [],
   "quarantine": [
     {
       "id": "ao-shearman-winter-2026-coop",
@@ -88,8 +38,8 @@
     },
     {
       "id": "white-case-saudi-law-trainee-2027",
-      "reason": "translation_review_pending"
+      "reason": "retrieval_or_receipt_failed"
     }
   ],
-  "sha256": "f5bc5540db4ebec29cf5f7a808aecdfd7f25e7a21935a0aa2b67b2972d66e459"
+  "sha256": "efb8379f76b326f29c136930b38e23842ec093038060d6b73bff9631e9ff8238"
 }
