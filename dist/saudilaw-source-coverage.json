@@ -1,7 +1,7 @@
 {
   "schema": "saudilaw-source-coverage/v1",
-  "generated_at": "2026-12-03T07:43:14.655Z",
-  "expires_at": "2026-12-03T19:43:14.655Z",
+  "generated_at": "2026-12-04T08:01:30.590Z",
+  "expires_at": "2026-12-04T20:01:30.590Z",
   "publication_enabled": false,
   "accepted": [],
   "entries": [
@@ -12,36 +12,14 @@
       "translation_sha256": "5c170396c18c8bc5db285af0dd8ed4b1f7f5c76127d9cfe24d08ce779a8a7cfd",
       "rendering_version": "saudilaw-weekly-render/v1",
       "translation_status": "pending",
-      "source_status": "verified",
-      "reason": null,
-      "checked_at": "2026-12-03T07:42:41.949Z",
-      "expires_at": "2026-12-03T19:43:14.655Z",
-      "application_result": "login_required",
-      "draft": {
-        "text": "**العربية**\n\nالرياض، المملكة العربية السعودية\n\n- بداية البرنامج: مارس 2027.\n- بحث قانوني ومراجعة مستندات واجتماعات وعمل بإشراف مهني عبر أقسام التدريب.\n- بكالوريوس قانون من جامعة سعودية، والسعي للحصول على ترخيص مزاولة المحاماة في السعودية.\n- الحد الأدنى للمعدل: 3.5 من 4.0 أو 4.5 من 5.0.\n- العربية لغة أم مع إجادتها تحدثًا وكتابةً.\n- الالتزام بمسار مهني قانوني دولي، بما فيه الحصول على درجة ماجستير في القانون وفق وصف جهة العمل «international LLM» قبل النظر في الانتقال إلى وظيفة محامٍ مشارك. الانتقال غير مضمون.\n- نمط العمل والراتب ومدة البرنامج غير محددة في هذه البيانات المراجعة.\n- آخر موعد معلن: 8 يناير 2027. وقت الإغلاق والمنطقة الزمنية غير محددين.\n- تم التحقق من نموذج إدخال البريد الإلكتروني العام فقط؛ لم يتم اختبار تسجيل الدخول أو اختيار البرنامج بعد الدخول أو إرسال طلب.\n- ملخص آلي لبيانات جهة العمل. قد تتغير الإتاحة؛ التقديم لدى جهة العمل مباشرة، والبوت لا يستقبل طلبات أو بيانات المتقدمين.\n\n**English**\n\nRiyadh, Saudi Arabia\n\n- Programme intake: March 2027.\n- Legal research, document checking, meetings and supervised work across training seats.\n- LLB from a Saudi university; seeking a Saudi licence to practise.\n- Minimum GPA: 3.5/4.0 or 4.5/5.0.\n- Native Arabic, fluent in writing and speech.\n- Commitment to an international legal career, including an international LLM before associate consideration. Progression is not guaranteed.\n- Work model, pay and programme duration are not specified in these reviewed facts.\n- Advertised application deadline: 8 January 2027. Closing time and timezone are unspecified.\n- Only the public email-entry form was checked; authentication, programme selection after login and submission were not tested.\n- Automated summary of employer information. Availability may change; apply directly to the employer. The bot does not accept applications or collect applicant information.\n\n[التقديم / Apply](https://whitecase.grad.allhires.com/app/) | [المصدر / Source](https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program)\n\nوقت التحقق / Checked: 2026-12-03T07:42:41.949Z\n\nالمرجع / Reference: white-case-saudi-law-trainee-2027",
-        "title": "[تدريب | Trainee] White & Case — برنامج التدريب في القانون السعودي لعام 2027 / Saudi Law Trainee Program 2027"
-      },
-      "draft_sha256": "e330255af0a035b4371e5d2d20d61f2babb4b9d29255ca6e65aea6326de84ca5",
-      "proofs": [
-        {
-          "bodyBytes": 15237,
-          "bodySha256": "d6e72aedc5c9731d8602a83349b5b7de0b8b7dd6aefa32356ee2895b90c1cfb8",
-          "checkedAt": "2026-12-03T07:42:41.949Z",
-          "finalUrl": "https://whitecase.grad.allhires.com/app/",
-          "kind": "http_html",
-          "status": 200,
-          "url": "https://whitecase.grad.allhires.com/app/"
-        },
-        {
-          "bodyBytes": 159156,
-          "bodySha256": "dfa7e19a9e9e3dbe748c1e9a5193555d7acf7cecfa8ffd360f0fce615c9b9a45",
-          "checkedAt": "2026-12-03T07:42:41.949Z",
-          "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program",
-          "kind": "http_html",
-          "status": 200,
-          "url": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program"
-        }
-      ]
+      "source_status": "attention_required",
+      "reason": "retrieval_or_receipt_failed",
+      "checked_at": null,
+      "expires_at": null,
+      "application_result": null,
+      "draft": null,
+      "draft_sha256": null,
+      "proofs": []
     },
     {
       "id": "ao-shearman-winter-2026-coop",
@@ -68,19 +46,19 @@
       "translation_status": "pending",
       "source_status": "verified",
       "reason": null,
-      "checked_at": "2026-12-03T07:43:14.208Z",
-      "expires_at": "2026-12-03T19:43:14.655Z",
+      "checked_at": "2026-12-04T08:01:30.122Z",
+      "expires_at": "2026-12-04T20:01:30.590Z",
       "application_result": "form_available",
       "draft": {
-        "text": "**العربية**\n\nفرصة لطلاب القانون الملتحقين حاليًا بجامعة معترف بها، مع سجل أكاديمي قوي وإجادة العربية والإنجليزية تحدثًا وقراءةً وكتابةً. يشترط امتلاك حق العمل في السعودية طوال مدة التدريب. يشمل التدريب خبرة عملية وبحثًا قانونيًا مع دعم وإرشاد من الفريق.\n\nالموعد النهائي والمدة والمكافأة: غير مذكورة في الإعلان.\n\nنموذج التقديم العام متاح مع اختيار «Student Intern»؛ لم يُرسل أي طلب.\n\n**English**\n\nAn opportunity for current law students at a recognised university, with a strong academic record and spoken, reading and written proficiency in Arabic and English. Applicants must have the right to work in Saudi Arabia throughout the internship. The placement includes practical experience and legal research with team support and guidance.\n\nDeadline, duration and compensation: not stated in the advert.\n\nThe public application form has Student Intern selected; no application was submitted.\n\n[التفاصيل / Details](https://www.segal.com.sa/en/careers/jobs/student-intern) · [التقديم / Apply](https://www.segal.com.sa/en/careers/apply?job=student-intern)\n\nالتحقق / Checked: 2026-12-03T07:43:14.208Z",
+        "text": "**العربية**\n\nفرصة لطلاب القانون الملتحقين حاليًا بجامعة معترف بها، مع سجل أكاديمي قوي وإجادة العربية والإنجليزية تحدثًا وقراءةً وكتابةً. يشترط امتلاك حق العمل في السعودية طوال مدة التدريب. يشمل التدريب خبرة عملية وبحثًا قانونيًا مع دعم وإرشاد من الفريق.\n\nالموعد النهائي والمدة والمكافأة: غير مذكورة في الإعلان.\n\nنموذج التقديم العام متاح مع اختيار «Student Intern»؛ لم يُرسل أي طلب.\n\n**English**\n\nAn opportunity for current law students at a recognised university, with a strong academic record and spoken, reading and written proficiency in Arabic and English. Applicants must have the right to work in Saudi Arabia throughout the internship. The placement includes practical experience and legal research with team support and guidance.\n\nDeadline, duration and compensation: not stated in the advert.\n\nThe public application form has Student Intern selected; no application was submitted.\n\n[التفاصيل / Details](https://www.segal.com.sa/en/careers/jobs/student-intern) · [التقديم / Apply](https://www.segal.com.sa/en/careers/apply?job=student-intern)\n\nالتحقق / Checked: 2026-12-04T08:01:30.122Z",
         "title": "سجال للمحاماة — طالب متدرب، الرياض | Segal Law Firm — Student Intern, Riyadh"
       },
-      "draft_sha256": "d6ad8e8d72c9f70b74c0a11a55f731a39521d84f1371f668d7fc8a5660a773d9",
+      "draft_sha256": "a4b4bc5a5e9394a1b66d06ed0de0e6b531db2566431a133cac34f9f4ba22046a",
       "proofs": [
         {
           "bodyBytes": 9350,
           "bodySha256": "060ca6246db61e11a9a207007b52713f84cd81b304114fe154c65f366a1073cf",
-          "checkedAt": "2026-12-03T07:43:14.208Z",
+          "checkedAt": "2026-12-04T08:01:30.122Z",
           "finalUrl": "https://www.segal.com.sa/en/careers/jobs/student-intern",
           "kind": "browser_dom",
           "status": 200,
@@ -89,7 +67,7 @@
         {
           "bodyBytes": 9603,
           "bodySha256": "d25c30ff71255e1751cbe4bff0b3c0c2b1d44d57fce66eaee8b17e5cc9ddab69",
-          "checkedAt": "2026-12-03T07:43:14.642Z",
+          "checkedAt": "2026-12-04T08:01:30.579Z",
           "finalUrl": "https://www.segal.com.sa/en/careers/apply?job=student-intern",
           "kind": "browser_dom",
           "status": 200,
@@ -190,5 +168,5 @@
       "recordSha256": "e5c8d119c5dfbb1edea4f30e4d3ecc0627ac332670866c284bebc675cd5822b6"
     }
   ],
-  "sha256": "42baa8a4987467a25ffbd4b94e069141d7552e0eec1044cad04129f5e438148a"
+  "sha256": "2db8bcd2137a5ab35cf5df393852f86794f9af78d9ec045ba671eeb5af15afdf"
 }
