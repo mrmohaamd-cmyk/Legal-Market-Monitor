@@ -543,9 +543,9 @@
       }
     }
   ],
-  "expiresAt": "2026-12-05T08:58:41.409Z",
-  "generatedAt": "2026-12-04T20:58:41.409Z",
+  "expiresAt": "2026-12-05T19:59:15.104Z",
+  "generatedAt": "2026-12-05T07:59:15.104Z",
   "publicationEnabled": false,
   "schema": "saudilaw-owner-bundle-feed/v1",
-  "sha256": "0a811f4cc544e1271bdb97d4d1f1dd2e5bbc873615ebfc7db014bfeff7b7ba90"
+  "sha256": "8ed2b334ca22c37936d2fcd8164a0987ee71addf50e892d5013713345df703f9"
 }
