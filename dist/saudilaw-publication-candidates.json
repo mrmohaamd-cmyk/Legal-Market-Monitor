@@ -3,9 +3,9 @@
   "catalogue_version": "saudilaw-upstream-v1",
   "publication_enabled": false,
   "accepted": [],
-  "upstream_sha256": "9314b55dba7343e0781c6a80ed7cff6e2a2cab23f0e61c8f7e2dfead30d15521",
-  "generated_at": "2026-12-10T22:58:38.953Z",
-  "expires_at": "2026-12-11T10:58:38.953Z",
+  "upstream_sha256": "3432124ce87bfa413eb3a79b624066f680e1ee13f2966ab1c41924065fe1ab92",
+  "generated_at": "2026-12-11T15:18:30.405Z",
+  "expires_at": "2026-12-12T03:18:30.405Z",
   "candidates": [],
   "quarantine": [
     {
@@ -41,5 +41,5 @@
       "reason": "retrieval_or_receipt_failed"
     }
   ],
-  "sha256": "d33c6ed397d6e352c2f2b0196b7039fa4d1a6f8394ade9d079e95fe869bb8b24"
+  "sha256": "60dff35286d868eb5a3f574367595a6891676c9c6d0f7ad97f91a905e8acedd7"
 }
