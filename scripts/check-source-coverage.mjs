@@ -9,7 +9,7 @@ import {SOURCE_COVERAGE_CATALOGUE as catalogue,SOURCE_COVERAGE_DISPOSITIONS as r
 import {compileSourceCoverage,sourceCoverageTuple} from '../contracts/source-coverage.mjs';
 import {canonical,digest,semanticRecord} from '../contracts/reviewed-content.mjs';
 import {verifySupported} from './pipeline/core.mjs';
-import {retrieveSource} from './reverify-opportunities.mjs';
+import {whiteCaseTransport} from './pipeline/transport.mjs';
 import {reviewAO} from './ao-verification.mjs';
 import {reviewSegal} from './segal-verification.mjs';
 import {projectVisibleHtml} from './coverage-browser-dom.mjs';
@@ -27,7 +27,7 @@ export async function checkSourceCoverage({feed,browser,clock=Date.now}={}){
    observations[entry.id]={status:'attention_required',reason:'reviewed_semantics_changed'};checks.push({id:entry.id,outcome:'attention_required',reason:'reviewed_semantics_changed'});continue;
   }
   if(entry.id==='white-case-saudi-law-trainee-2027'){
-   const result=await verifySupported(record,{retrieve:retrieveSource,now:clock()});
+   const result=await verifySupported(record,{retrieve:whiteCaseTransport(),now:clock()});
    if(result.ok){observations[entry.id]={status:'verified',checkedAt:result.checked_at,semanticSha256:sourceCoverageTuple(entry).semanticSha256,applicationResult:result.application_result,
      proofs:result.evidence.map(p=>({url:p.request_url,finalUrl:p.final_url,kind:'http_html',status:p.status,checkedAt:p.checked_at,bodySha256:p.body_sha256,bodyBytes:p.body_bytes}))};}
    else observations[entry.id]={status:'attention_required',reason:result.reason};

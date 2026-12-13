@@ -6,6 +6,8 @@ import {execFileSync} from 'node:child_process';
 import {digest} from '../contracts/reviewed-content.mjs';
 import {validateOwnerJob} from '../contracts/owner-job.mjs';
 import {compileOwnerBundleFeed} from './pipeline/owner-bundle-feed.mjs';
+import {verifySupported} from './pipeline/core.mjs';
+import {WHITE_CASE} from './pipeline/catalogue.mjs';
 import {createTransport} from './pipeline/transport.mjs';
 const INPUT='config/saudilaw-owner-bundles.json';
 export async function runOwnerBundleCheck(directory,{root=process.cwd(),env=process.env,clock=Date.now,transportFactory=createTransport}={}){
@@ -21,20 +23,27 @@ export async function runOwnerBundleCheck(directory,{root=process.cwd(),env=proc
  }
  // Reuse audited HTTP transport in bounded groups; each exact URL first passes
  // fixed employer/domain/path validation in validateOwnerJob.
+ // Keep only the two trainee responses in memory. The site verifier needs the
+ // original article and form markup. A translated preview or a text pin alone
+ // cannot establish either. No additional request, retry or login is made.
+ const siteResponses=new Map(),siteStarted=clock();
  const transports=new Map(),transportFailures=[];
  const retrieve=async url=>{
   const index=jobs.findIndex(job=>job.sources.some(source=>source.url===url));
   if(index<0)return {error:'unreviewed_destination'};
   if(!transports.has(index))transports.set(index,transportFactory({allowedUrls:jobs[index].sources.map(source=>source.url),maxRequests:8,totalMs:60000}));
   const result=await transports.get(index)(url);
+  if([WHITE_CASE.reviewedRecord.application_url,WHITE_CASE.reviewedRecord.firm_careers_url].includes(url)&&!siteResponses.has(url))siteResponses.set(url,result);
   if(result.error)transportFailures.push({url,status:result.status??null,reason:result.error});
   return result;
  };
  const evidence=[];
  try{
   const feed=await compileOwnerBundleFeed({bundles:input.bundles,retrieve,browser,clock,onSourceObserved:proof=>evidence.push({...proof,visibleText:proof.visibleText.slice(0,50000),visibleTextTruncated:proof.visibleText.length>50000})});
+  const siteTrainee=await verifySupported(WHITE_CASE.reviewedRecord,{retrieve:url=>siteResponses.get(url),now:siteStarted});
   const sourceCommit=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
   const report={schema:'saudilaw-owner-bundle-check/v1',sourceCommit,workflowSourceCommit:env.GITHUB_SHA??sourceCommit,inputPath:INPUT,inputSha256:digest(input),feedSha256:feed.sha256,generatedAt:feed.generatedAt,publicationEnabled:false,
+   siteTrainee,runId:env.GITHUB_RUN_ID,attempt:env.GITHUB_RUN_ATTEMPT,
    bundles:feed.bundles.map(b=>({id:b.id,members:b.members.map(item=>({id:item.job.id,sourceStatus:item.sourceStatus,reason:item.reason}))})),evidence,transportFailures};
   await mkdir(directory,{recursive:true});
   await writeFile(join(directory,'owner-bundles.json'),JSON.stringify(feed,null,2)+'\n');

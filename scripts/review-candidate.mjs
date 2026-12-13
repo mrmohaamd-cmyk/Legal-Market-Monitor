@@ -6,7 +6,8 @@ import {readFileSync} from 'node:fs';
 import {readFile,writeFile,mkdir,stat} from 'node:fs/promises';
 import {resolve,join} from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {evaluateSource,retrieveSource} from './reverify-opportunities.mjs';
+import {evaluateSource} from './reverify-opportunities.mjs';
+import {whiteCaseTransport} from './pipeline/transport.mjs';
 import {verifyWhiteCaseProgrammeFacts} from './whitecase-verification.mjs';
 
 export const CANDIDATE_PATH='dist/saudilaw-publication-candidates.json';
@@ -38,7 +39,7 @@ function render(checkedAt){
 // The production call below fixes the public programme verifier. Tests may build
 // an isolated instance using synthetic article text; CLI/input JSON cannot inject one.
 export function createReviewCandidateProducer({verifyFacts=verifyWhiteCaseProgrammeFacts}={}){
-  return async function produce(feed,{retrieve=retrieveSource,clock=Date.now,sourceCommit=null}={}){
+  return async function produce(feed,{retrieve=whiteCaseTransport(),clock=Date.now,sourceCommit=null}={}){
     const started=clock();if(!Number.isSafeInteger(started))throw new Error('Invalid producer clock.');
     if(sourceCommit!==null&&!/^[a-f0-9]{40}$/.test(sourceCommit))throw new Error('Invalid producer source commit.');
     if(!feed||feed.verification_window_hours!==168||!Array.isArray(feed.records)||feed.records.length>1000)throw new Error('Unexpected public feed.');

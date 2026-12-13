@@ -117,12 +117,20 @@ export async function reviewFeed(feed, {now = Date.now(), retrieve = retrieveSou
 }
 
 export function reportMarkdown(report) {
-  return `# First-party source check\n\nChecked ${report.checked_at}. ${report.publication}\n\nThe verification window for this check is ${report.verification_window_hours} hours (${report.verification_window_hours / 24} days). Unsupported automatic checks leave human evidence untouched; elapsed evidence still expires in the browser. A working page or unchanged fingerprint alone cannot renew evidence.\n\n` + report.checks.map(check => `## ${check.id}\n\n- Outcome: ${check.outcome}${check.applied ? '' : ' (record unchanged)'}\n- Source: ${check.source_url}\n- HTTP: ${check.http_status ?? 'not available'}${check.retrieval_error ? ` (${check.retrieval_error})` : ''}\n- Response fingerprint: ${check.response_body_sha256 || 'not available'}\n- Evidence: ${check.reason}\n${check.retained_status ? `- Retained editorial status: ${check.retained_status}. ${check.application_note}\n` : ''}${(check.evidence || []).map(item => `- Route evidence: ${item.request_url} → HTTP ${item.status ?? 'unavailable'}; SHA-256 ${item.body_sha256 ?? 'unavailable'}\n`).join('')}`).join('\n') + '\nThe explicit AllHires programme rows, Kirkland entry-level email route and the two reviewed Latham same-role application journeys have automatic verification adapters. A&O Shearman, Pinsent Masons and Segal require browser or editorial review. The AllHires automatic check uses an early editorial cutoff at the start of the stated deadline date in Riyadh; this is not an inferred employer closing instant. No account login, application submission, email delivery test, paid provider or access-control bypass is performed.\n';
+  return `# First-party source check\n\nChecked ${report.checked_at}. ${report.publication}\n\nThe verification window for this check is ${report.verification_window_hours} hours (${report.verification_window_hours / 24} days). Unsupported automatic checks leave human evidence untouched; elapsed evidence still expires in the browser. A working page or unchanged fingerprint alone cannot renew evidence.\n\n` + report.checks.map(check => `## ${check.id}\n\n- Outcome: ${check.outcome}${check.applied ? '' : ' (record unchanged)'}\n- Source: ${check.source_url}\n- HTTP: ${check.http_status ?? 'not available'}${check.retrieval_error ? ` (${check.retrieval_error})` : ''}\n- Response fingerprint: ${check.response_body_sha256 || 'not available'}\n- Evidence: ${check.reason}\n${check.retained_status ? `- Retained editorial status: ${check.retained_status}. ${check.application_note}\n` : ''}${(check.evidence || []).map(item => `- Route evidence: ${item.request_url} → HTTP ${item.status ?? 'unavailable'}; SHA-256 ${item.body_sha256 ?? 'unavailable'}${item.checked_at ? ' at ' + item.checked_at : ''}\n`).join('')}`).join('\n') + '\nThe explicit AllHires programme rows, Kirkland entry-level email route and the two reviewed Latham same-role application journeys have automatic verification adapters. A&O Shearman and Pinsent Masons require editorial review. Segal requires matching browser checks. The AllHires automatic check uses an early editorial cutoff at the start of the stated deadline date in Riyadh; this is not an inferred employer closing instant. No account login, application submission, email delivery test, paid provider or access-control bypass is performed.\n';
 }
 
 export async function run(input = 'dist/opportunities.json', outputDir = 'source-check-results') {
   const feed = JSON.parse(await readFile(input, 'utf8'));
   const result = await reviewFeed(feed);
+  result.report.runId=process.env.GITHUB_RUN_ID;
+  result.report.attempt=process.env.GITHUB_RUN_ATTEMPT;
+  result.report.workflowSourceCommit=process.env.GITHUB_SHA;
+  await writeProposal(result, outputDir);
+  return result;
+}
+
+export async function writeProposal(result,outputDir) {
   await mkdir(outputDir, {recursive:true});
   await writeFile(join(outputDir, 'proposed-opportunities.json'), JSON.stringify(result.feed, null, 2) + '\n');
   await writeFile(join(outputDir, 'source-check.json'), JSON.stringify(result.report, null, 2) + '\n');
