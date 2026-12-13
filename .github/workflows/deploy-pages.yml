@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Evidence is committed with GITHUB_TOKEN, so those pushes do not start a run.
+  workflow_run:
+    workflows: [Prepare verified opportunity refresh]
+    branches: [main]
+    types: [completed]
 
 permissions:
   contents: read
@@ -16,15 +21,36 @@ concurrency:
 
 jobs:
   deploy:
+    if: >-
+      github.repository == 'mrmohaamd-cmyk/Legal-Market-Monitor' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.head_branch == 'main' &&
+        contains(fromJSON('["push","schedule","workflow_dispatch"]'), github.event.workflow_run.event)))
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      # The event SHA is main at completion. The producer head predates its writes.
+      # Never execute the draft, an upstream artifact or a caller-supplied ref.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check reviewed source and reject an obsolete deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          echo "Deploying reviewed main $GITHUB_SHA"
       - name: Validate before publishing
         run: npm run build
       - uses: actions/configure-pages@v5
@@ -35,3 +61,5 @@ jobs:
           path: ./dist
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify served feeds against the exact published revision
+        run: node scripts/verify-pages.mjs
