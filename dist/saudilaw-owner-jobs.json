@@ -1,6 +1,6 @@
 {
-  "expiresAt": "2026-12-13T16:38:04.660Z",
-  "generatedAt": "2026-12-13T04:38:04.660Z",
+  "expiresAt": "2026-12-14T01:20:18.176Z",
+  "generatedAt": "2026-12-13T13:20:18.176Z",
   "jobs": [
     {
       "applicationResult": null,
@@ -150,16 +150,16 @@
       "sourceStatus": "attention_required"
     },
     {
-      "applicationResult": null,
-      "checkedAt": null,
-      "expiresAt": null,
+      "applicationResult": "form_available",
+      "checkedAt": "2026-12-13T13:20:17.367Z",
+      "expiresAt": "2026-12-14T01:20:18.176Z",
       "job": {
         "applicationResult": "form_available",
         "context": {
           "evidence": [
             {
-              "bodySha256": "060ca6246db61e11a9a207007b52713f84cd81b304114fe154c65f366a1073cf",
-              "checkedAt": "2026-11-10T23:46:27.946Z",
+              "bodySha256": "6d2aff8c5fa177c4290ced066151a5fd4e1dfca66cb8541f34cabfb17a01cef9",
+              "checkedAt": "2026-12-13T04:38:03.612Z",
               "claimIds": [
                 "firm-presence",
                 "firm-work"
@@ -192,7 +192,7 @@
             ]
           },
           "opportunityIdentity": "fd0bff9657da3facda875af498f62a9f8861ab267280d992e08f40720a623568",
-          "researchedAt": "2026-11-10T23:46:49.635Z",
+          "researchedAt": "2026-12-13T13:11:01.044Z",
           "reviewContext": {
             "fixtureOnly": false,
             "note": "Primary vacancy reviewed in full; paraphrased bilingual context. This intake grants no content or schedule approval.",
@@ -208,9 +208,9 @@
           ],
           "kind": "reviewed_historical_context",
           "reason": "Seven-day review lease for limited firm context supported by the inspected vacancy; this is not live vacancy evidence.",
-          "reviewedAt": "2026-11-10T23:46:49.635Z",
+          "reviewedAt": "2026-12-13T13:11:01.044Z",
           "schema": "saudilaw-historical-context-lease/v1",
-          "validUntil": "2026-11-17T23:40:39.767Z"
+          "validUntil": "2026-12-20T13:11:01.044Z"
         },
         "editorialCutoffAt": null,
         "employerKey": "segal",
@@ -222,8 +222,8 @@
         },
         "sources": [
           {
-            "bodyBytes": 9350,
-            "bodySha256": "060ca6246db61e11a9a207007b52713f84cd81b304114fe154c65f366a1073cf",
+            "bodyBytes": 9452,
+            "bodySha256": "6d2aff8c5fa177c4290ced066151a5fd4e1dfca66cb8541f34cabfb17a01cef9",
             "kind": "browser_dom",
             "requiredText": [
               "Student Intern",
@@ -233,8 +233,8 @@
             "url": "https://www.segal.com.sa/en/careers/jobs/student-intern"
           },
           {
-            "bodyBytes": 9603,
-            "bodySha256": "d25c30ff71255e1751cbe4bff0b3c0c2b1d44d57fce66eaee8b17e5cc9ddab69",
+            "bodyBytes": 9705,
+            "bodySha256": "66094bd54693dbd5f3ba306cc7a630935916b76b8402b644d52f83662dc16219",
             "kind": "browser_dom",
             "requiredText": [
               "Student Intern",
@@ -292,12 +292,31 @@
           "source_url": "https://www.segal.com.sa/en/careers/jobs/student-intern"
         }
       },
-      "proofs": [],
-      "reason": "source_fingerprint_changed",
-      "sourceStatus": "attention_required"
+      "proofs": [
+        {
+          "bodyBytes": 9452,
+          "bodySha256": "6d2aff8c5fa177c4290ced066151a5fd4e1dfca66cb8541f34cabfb17a01cef9",
+          "checkedAt": "2026-12-13T13:20:17.367Z",
+          "finalUrl": "https://www.segal.com.sa/en/careers/jobs/student-intern",
+          "kind": "browser_dom",
+          "status": 200,
+          "url": "https://www.segal.com.sa/en/careers/jobs/student-intern"
+        },
+        {
+          "bodyBytes": 9705,
+          "bodySha256": "66094bd54693dbd5f3ba306cc7a630935916b76b8402b644d52f83662dc16219",
+          "checkedAt": "2026-12-13T13:20:18.176Z",
+          "finalUrl": "https://www.segal.com.sa/en/careers/apply?job=student-intern",
+          "kind": "browser_dom",
+          "status": 200,
+          "url": "https://www.segal.com.sa/en/careers/apply?job=student-intern"
+        }
+      ],
+      "reason": null,
+      "sourceStatus": "verified"
     }
   ],
   "publicationEnabled": false,
   "schema": "saudilaw-owner-job-feed/v1",
-  "sha256": "bc348d99044d24674360092cfe3416b35b950d54b739cd434ac208f99c3957b1"
+  "sha256": "3a90329ae34feca6815824d45796cb444229623556e754cae90353b05847ebc5"
 }
