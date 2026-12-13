@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-10T23:52:44.914Z",
+  "generated_at": "2026-12-13T13:12:10.558Z",
   "verification_window_hours": 168,
   "coverage": "42-firm target registry, not an exhaustive market census or 42 fully automated vacancy feeds. Public roles require first-party verification and review. Individual verification timestamps control freshness.",
   "coverage_audit": {
     "backfill_at": "2026-09-21T00:40:38Z",
     "target_firm_count": 42,
     "current_record_count": 8,
-    "current_route_firm_count": 5,
-    "closed_programme_count": 2,
+    "current_route_firm_count": 4,
+    "closed_programme_count": 3,
     "no_record_displayed_count": 35,
-    "scope_note": "The 42-employer registry retains eight records: three advertised openings, three standing recruitment routes and two closed named programmes. Counts are editorial bookkeeping, not proof of current source freshness or complete vacancy discovery. Each record retains its own evidence dates; missing records do not establish no vacancy. Pinsent requisition 3672 was positively closed on 10 November 2026 without treating its generic programme index as a new opening.",
+    "scope_note": "Eight retained records across five firms. The 13 December review found two advertised openings, three standing recruitment routes and three closed or expired records. Record-level dates govern availability. A missing listing does not establish that a firm has no vacancies.",
     "firms": [
       {
         "firm_name": "A&O Shearman",
-        "review_state": "current_route",
+        "review_state": "closed_programme",
         "record_ids": [
           "ao-shearman-winter-2026-coop"
         ],
-        "reviewed_at": "2026-11-06T11:45:00Z"
+        "reviewed_at": "2026-12-13T13:12:10.558Z"
       },
       {
         "firm_name": "Addleshaw Goddard",
@@ -115,7 +115,7 @@
         "record_ids": [
           "kirkland-riyadh-entry-level"
         ],
-        "reviewed_at": "2026-11-06T11:45:00Z"
+        "reviewed_at": "2026-12-13T13:12:10.558Z"
       },
       {
         "firm_name": "Latham & Watkins",
@@ -124,7 +124,7 @@
           "latham-riyadh-graduate-coop",
           "latham-riyadh-trainee-associate"
         ],
-        "reviewed_at": "2026-11-06T11:45:00Z"
+        "reviewed_at": "2026-12-13T13:12:10.558Z"
       },
       {
         "firm_name": "Linklaters",
@@ -191,7 +191,7 @@
           "white-case-saudi-coop-2027",
           "white-case-saudi-law-trainee-2027"
         ],
-        "reviewed_at": "2026-11-06T11:45:00Z"
+        "reviewed_at": "2026-12-13T13:12:10.558Z"
       },
       {
         "firm_name": "Dentons",
@@ -263,7 +263,7 @@
         "record_ids": [
           "segal-riyadh-student-intern-2026"
         ],
-        "reviewed_at": "2026-11-06T11:45:00Z",
+        "reviewed_at": "2026-12-13T13:12:10.558Z",
         "presence_url": "https://www.segal.com.sa/en/careers",
         "coverage_type": "First-party Riyadh careers index and live vacancy page"
       }
@@ -309,24 +309,24 @@
       "eligibility_state": "confirmed",
       "eligibility_summary": "Undergraduate Law student; Arabic and English; strong GPA; assessment; COOP must be a graduation requirement.",
       "eligibility_source_text": "The official posting requires current undergraduate law enrolment, Arabic and English fluency, a strong GPA, an assessment, and a university letter confirming COOP as a graduation requirement.",
-      "editorial_assessment": "The clearest dated Saudi early-career opening in this feed. It provides direct exposure to international transactions and disputes; possible future trainee consideration is mentioned, but not promised.",
+      "editorial_assessment": "This winter intake is historical. Check the firm’s programme page for future application windows.",
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-09-20T15:00:00+03:00",
       "last_verified_at": "2026-11-06T11:45:00Z",
-      "materially_updated_at": "2026-10-03T08:52:00Z",
-      "status": "open",
-      "provenance_notes": "Editorial review completed 2026-11-06T11:45:00Z, with first-party source retrieval and coordinated public application-entry browser checks. Official vacancy 11180BR and linked BrassRing job 98119 remain available; the application entry reaches sign-in. Source content and the browser review were checked on 6 November 2026. The source retains 30 November 2026 at 5pm without a timezone. Authentication and submission were not tested.",
+      "materially_updated_at": "2026-12-13T13:12:10.558Z",
+      "status": "expired",
+      "provenance_notes": "Editorial review completed 2026-11-06T11:45:00Z, with first-party source retrieval and coordinated public application-entry browser checks. Official vacancy 11180BR and linked BrassRing job 98119 remain available; the application entry reaches sign-in. Source content and the browser review were checked on 6 November 2026. The source retains 30 November 2026 at 5pm without a timezone. Authentication and submission were not tested. Reviewed on 13 December 2026. The recorded employer deadline has elapsed in all time zones. The current HTTP 404 did not establish closure. Previous verification and application evidence are retained.",
       "application_open_date": "2026-09-14",
       "deadline_source_text": "30 November 2026 at 5pm (timezone not stated by source)",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-11-06T11:45:00Z",
+      "last_reviewed_at": "2026-12-13T13:12:10.558Z",
       "application_check": {
         "checked_at": "2026-11-06T11:45:00Z",
         "result": "login_required",
         "note": "Official vacancy 11180BR and linked BrassRing job 98119 remain available; the application entry reaches sign-in. Source content and the browser review were checked on 6 November 2026. The source retains 30 November 2026 at 5pm without a timezone. Authentication and submission were not tested."
       },
-      "availability_note": null
+      "availability_note": "The stated application date of 30 November 2026 has passed. The employer did not specify a time zone."
     },
     {
       "id": "latham-riyadh-graduate-coop",
@@ -366,14 +366,14 @@
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-09-20T15:00:00+03:00",
-      "last_verified_at": "2026-11-10T23:52:44.914Z",
+      "last_verified_at": "2026-12-13T04:36:31.851Z",
       "materially_updated_at": "2026-10-29T23:18:54.239Z",
       "status": "open",
-      "provenance_notes": "Automatic first-party route check at 2026-11-10T23:52:44.914Z. Latham requisition 11016 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed.",
+      "provenance_notes": "Automatic first-party route check at 2026-12-13T04:36:31.851Z. Latham requisition 11016 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed.",
       "record_kind": "recruitment_route",
-      "last_reviewed_at": "2026-11-10T23:52:44.914Z",
+      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
       "application_check": {
-        "checked_at": "2026-11-10T23:52:44.914Z",
+        "checked_at": "2026-12-13T04:36:31.851Z",
         "result": "login_required",
         "note": "Latham requisition 11016 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed."
       },
@@ -417,14 +417,14 @@
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-09-20T15:00:00+03:00",
-      "last_verified_at": "2026-11-10T23:52:44.914Z",
+      "last_verified_at": "2026-12-13T04:36:31.851Z",
       "materially_updated_at": "2026-10-29T23:18:54.239Z",
       "status": "open",
-      "provenance_notes": "Automatic first-party route check at 2026-11-10T23:52:44.914Z. Latham requisition 11015 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed.",
+      "provenance_notes": "Automatic first-party route check at 2026-12-13T04:36:31.851Z. Latham requisition 11015 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed.",
       "record_kind": "recruitment_route",
-      "last_reviewed_at": "2026-11-10T23:52:44.914Z",
+      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
       "application_check": {
-        "checked_at": "2026-11-10T23:52:44.914Z",
+        "checked_at": "2026-12-13T04:36:31.851Z",
         "result": "login_required",
         "note": "Latham requisition 11015 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed."
       },
@@ -460,14 +460,14 @@
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-09-21T00:40:38Z",
-      "last_verified_at": "2026-11-10T23:52:44.914Z",
+      "last_verified_at": "2026-12-13T04:36:31.851Z",
       "materially_updated_at": "2026-10-29T23:18:54.239Z",
       "status": "open",
-      "provenance_notes": "Automatic first-party route check at 2026-11-10T23:52:44.914Z. The first-party Riyadh page still publishes its entry-level legal recruiting email inside the Apply Now — Entry Level card. This verifies a standing email route, not immediate headcount or mailbox delivery.",
+      "provenance_notes": "Automatic first-party route check at 2026-12-13T04:36:31.851Z. The first-party Riyadh page still publishes its entry-level legal recruiting email inside the Apply Now — Entry Level card. This verifies a standing email route, not immediate headcount or mailbox delivery.",
       "record_kind": "recruitment_route",
-      "last_reviewed_at": "2026-11-10T23:52:44.914Z",
+      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
       "application_check": {
-        "checked_at": "2026-11-10T23:52:44.914Z",
+        "checked_at": "2026-12-13T04:36:31.851Z",
         "result": "email_route",
         "note": "The first-party Riyadh page still publishes its entry-level legal recruiting email inside the Apply Now — Entry Level card. This verifies a standing email route, not immediate headcount or mailbox delivery."
       },
@@ -572,16 +572,16 @@
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-10-03T05:55:00Z",
-      "last_verified_at": "2026-11-06T11:45:00Z",
+      "last_verified_at": "2026-12-13T04:37:57.977Z",
       "materially_updated_at": "2026-10-03T05:55:00Z",
       "status": "open",
-      "provenance_notes": "Editorial review completed 2026-11-06T11:45:00Z, with first-party source retrieval and coordinated public application-entry browser checks. Official Student Intern vacancy SG-JOB-2026-0002 remains advertised. Its linked application form renders and the browser review confirmed Student Intern selected in the Vacancy field with a matching Applying For link. Law-student status, Arabic/English, strong academics and Saudi work rights remain required. No deadline, duration or pay is stated. Nothing was submitted.",
+      "provenance_notes": "The employer lists Student Intern (SG-JOB-2026-0002) in Riyadh. Browser checks confirmed the matching Vacancy selection, role backlink and application controls. No deadline or pay is stated. No form was submitted.",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-11-06T11:45:00Z",
+      "last_reviewed_at": "2026-12-13T13:12:10.558Z",
       "application_check": {
-        "checked_at": "2026-11-06T11:45:00Z",
+        "checked_at": "2026-12-13T04:37:59.220Z",
         "result": "form_available",
-        "note": "Official Student Intern vacancy SG-JOB-2026-0002 remains advertised. Its linked application form renders and the browser review confirmed Student Intern selected in the Vacancy field with a matching Applying For link. Law-student status, Arabic/English, strong academics and Saudi work rights remain required. No deadline, duration or pay is stated. Nothing was submitted."
+        "note": "The employer lists Student Intern (SG-JOB-2026-0002) in Riyadh. Browser checks confirmed the matching Vacancy selection, role backlink and application controls. No deadline or pay is stated. No form was submitted."
       },
       "availability_note": null
     },
@@ -627,9 +627,9 @@
       "deadline_source_text": "Deadline passed (live portal); previously 30/10/2026, with no stated closing time or timezone",
       "provenance_notes": "Editorial review completed 2026-11-06T11:45:00Z, with first-party source retrieval and coordinated public application-entry browser checks. The first-party AllHires row for Saudi COOP Internship 2027, January 2027, now explicitly says Deadline passed. This is affirmative closure evidence. The prior published date was 30/10/2026; the exact closing time and timezone remain unknown. The record is archived as closed and its last successful open-availability verification is retained.",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-11-10T23:52:44.914Z",
+      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
       "application_check": {
-        "checked_at": "2026-11-10T23:52:44.914Z",
+        "checked_at": "2026-12-13T04:36:31.851Z",
         "result": "unverified",
         "note": "The first-party portal explicitly marks Saudi COOP Internship 2027 (January 2027) “Deadline passed”. Other programmes on the page do not affect this finding."
       },
@@ -654,7 +654,7 @@
       "application_open_date": "2026-09-01",
       "deadline_at": null,
       "first_seen_at": "2026-10-03T09:27:43.979Z",
-      "last_verified_at": "2026-11-10T23:52:44.914Z",
+      "last_verified_at": "2026-12-13T04:38:08.046Z",
       "materially_updated_at": "2026-11-06T11:45:00Z",
       "status": "open",
       "id": "white-case-saudi-law-trainee-2027",
@@ -679,13 +679,13 @@
       "editorial_assessment": "A direct Saudi qualification pathway. Associate progression is conditional, not guaranteed; do not confuse it with the separate GCC English-law programme.",
       "programme_start_month": "2027-03",
       "deadline_source_text": "8 January 2027 (portal: 08/01/2027, DD/MM/YYYY; closing time and timezone not stated)",
-      "provenance_notes": "Automatic first-party route check at 2026-11-10T23:52:44.914Z. The exact Saudi Law Trainee Program 2027 row shows March 2027 and 08/01/2027, and the public email-entry form is available. Authentication, programme selection after login and submission were not tested. The review cutoff is editorial, not an employer closing instant. The separate first-party Saudi Law Trainee programme article also retains its reviewed programme and eligibility facts.",
+      "provenance_notes": "The Saudi Law Trainee Program 2027 row shows March 2027 and 8 January 2027. The portal offers public email entry. Separate inspection confirmed the programme and eligibility on the firm’s website after one automated check returned HTTP 403. No sign-in, programme selection or submission was tested.",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-11-10T23:52:44.914Z",
+      "last_reviewed_at": "2026-12-13T13:12:10.558Z",
       "application_check": {
-        "checked_at": "2026-11-10T23:52:44.914Z",
+        "checked_at": "2026-12-13T04:36:31.851Z",
         "result": "login_required",
-        "note": "The exact Saudi Law Trainee Program 2027 row shows March 2027 and 08/01/2027, and the public email-entry form is available. Authentication, programme selection after login and submission were not tested. The review cutoff is editorial, not an employer closing instant. The separate first-party Saudi Law Trainee programme article also retains its reviewed programme and eligibility facts."
+        "note": "The Saudi Law Trainee Program 2027 row shows March 2027 and 8 January 2027. The portal offers public email entry. Separate inspection confirmed the programme and eligibility on the firm’s website after one automated check returned HTTP 403. No sign-in, programme selection or submission was tested."
       },
       "availability_note": null,
       "review_due_at": "2027-01-07T21:00:00.000Z"
