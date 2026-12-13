@@ -14,9 +14,9 @@ on:
       - 'contracts/programme-bundle.mjs'
       - 'contracts/white-case-identity.mjs'
   schedule:
-    # Multiple opportunities to prepare review within the 7-day (168-hour) evidence window.
-    # GitHub schedules are best effort and may still be delayed or skipped.
-    - cron: '17 */6 * * *'
+    # Offer four attempts during each 12-hour owner review window. The
+    # same workflow and concurrency group handle delays and manual runs.
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -46,6 +46,7 @@ jobs:
         run: |
           node --test
           npm run build
+          node scripts/check-review-interval.mjs
       - name: Prepare the fixed review-only candidate from fresh official evidence
         run: node scripts/review-candidate.mjs dist/opportunities.json "$RUNNER_TEMP/review-candidate"
       - name: Renew only the fixed candidate artifact on the unchanged main revision
@@ -119,6 +120,7 @@ jobs:
           if-no-files-found: warn
       - name: Validate the proposed feed and browser journeys before changing a branch
         run: |
+          node scripts/supplement-site-proposal.mjs "$RUNNER_TEMP"
           cp "$RUNNER_TEMP/source-check/proposed-opportunities.json" dist/opportunities.json
           npm run build
           node scripts/browser-check.mjs

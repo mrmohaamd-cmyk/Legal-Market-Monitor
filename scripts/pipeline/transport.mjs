@@ -1,5 +1,13 @@
 import {createHash} from 'node:crypto';
 import {isIP} from 'node:net';
+import {WHITE_CASE} from './catalogue.mjs';
+
+// Use the same bounded, anonymous adapter as the reviewed programme check.
+// No URL comes from a feed or a caller. There is no retry after a denial.
+export function whiteCaseTransport() {
+  const {source_url,firm_careers_url} = WHITE_CASE.reviewedRecord;
+  return createTransport({allowedUrls:[source_url,firm_careers_url],maxRequests:2});
+}
 
 const CAPS = {
   maxRequests: 8, maxBytes: 2_000_000, totalBytes: 4_000_000,
