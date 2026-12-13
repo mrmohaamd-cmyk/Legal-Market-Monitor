@@ -3,14 +3,14 @@
   "catalogue_version": "saudilaw-upstream-v1",
   "publication_enabled": false,
   "accepted": [],
-  "upstream_sha256": "a49d48e3742d1c4da22cc2a2d6010197f7ca5bf87b035415b07e93ed580c8761",
-  "generated_at": "2026-12-13T04:36:28.541Z",
-  "expires_at": "2026-12-13T16:36:28.541Z",
+  "upstream_sha256": "ec5806c65b482b7d2ff816ef2e9585814df7e6f03c7f92eb04a41cb200f10379",
+  "generated_at": "2026-12-13T13:19:08.788Z",
+  "expires_at": "2026-12-14T01:19:08.788Z",
   "candidates": [],
   "quarantine": [
     {
       "id": "ao-shearman-winter-2026-coop",
-      "reason": "unsupported_source"
+      "reason": "not_open_no_automatic_reopening"
     },
     {
       "id": "latham-riyadh-graduate-coop",
@@ -41,5 +41,5 @@
       "reason": "retrieval_or_receipt_failed"
     }
   ],
-  "sha256": "f9f63655fe3b86a71ae30e3fad3f4738b41c92d7a72e07b03154ae1b409eef62"
+  "sha256": "03f55b228043bbf82c13090bf844d18c0530838c11ee1b7bfd109af68ac43472"
 }
