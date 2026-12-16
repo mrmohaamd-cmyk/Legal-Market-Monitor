@@ -17,9 +17,9 @@
       "id": "white-case-saudi-gcc-three-programmes-2027-2029",
       "members": [
         {
-          "applicationResult": null,
-          "checkedAt": null,
-          "expiresAt": null,
+          "applicationResult": "login_required",
+          "checkedAt": "2026-12-16T11:48:55.197Z",
+          "expiresAt": "2026-12-16T23:48:55.804Z",
           "job": {
             "applicationResult": "login_required",
             "context": {
@@ -184,14 +184,33 @@
               "source_url": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program"
             }
           },
-          "proofs": [],
-          "reason": "source_unavailable",
-          "sourceStatus": "attention_required"
+          "proofs": [
+            {
+              "bodyBytes": 8622,
+              "bodySha256": "c9eaf6ed817f08d85c89291290dca01abe959d9c8245e6e679a78cc8075fd2cf",
+              "checkedAt": "2026-12-16T11:48:55.197Z",
+              "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program",
+              "kind": "http_visible_text",
+              "status": 200,
+              "url": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program"
+            },
+            {
+              "bodyBytes": 1574,
+              "bodySha256": "2a632163f69fe8540d00a44f92588c9f3b96fc11e62b1845faac4348f639c98f",
+              "checkedAt": "2026-12-16T11:48:55.677Z",
+              "finalUrl": "https://whitecase.grad.allhires.com/app/",
+              "kind": "http_visible_text",
+              "status": 200,
+              "url": "https://whitecase.grad.allhires.com/app/"
+            }
+          ],
+          "reason": null,
+          "sourceStatus": "verified"
         },
         {
-          "applicationResult": null,
-          "checkedAt": null,
-          "expiresAt": null,
+          "applicationResult": "login_required",
+          "checkedAt": "2026-12-16T11:48:55.755Z",
+          "expiresAt": "2026-12-16T23:48:55.804Z",
           "job": {
             "applicationResult": "login_required",
             "context": {
@@ -354,14 +373,33 @@
               "source_url": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law"
             }
           },
-          "proofs": [],
-          "reason": "source_unavailable",
-          "sourceStatus": "attention_required"
+          "proofs": [
+            {
+              "bodyBytes": 12064,
+              "bodySha256": "7a6208b0c0c669a9a30c5fdb15e33a1590a625b38cde8acca83cb10c016b533f",
+              "checkedAt": "2026-12-16T11:48:55.755Z",
+              "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law",
+              "kind": "http_visible_text",
+              "status": 200,
+              "url": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law"
+            },
+            {
+              "bodyBytes": 1574,
+              "bodySha256": "2a632163f69fe8540d00a44f92588c9f3b96fc11e62b1845faac4348f639c98f",
+              "checkedAt": "2026-12-16T11:48:55.759Z",
+              "finalUrl": "https://whitecase.grad.allhires.com/app/",
+              "kind": "http_visible_text",
+              "status": 200,
+              "url": "https://whitecase.grad.allhires.com/app/"
+            }
+          ],
+          "reason": null,
+          "sourceStatus": "verified"
         },
         {
-          "applicationResult": null,
-          "checkedAt": null,
-          "expiresAt": null,
+          "applicationResult": "login_required",
+          "checkedAt": "2026-12-16T11:48:55.800Z",
+          "expiresAt": "2026-12-16T23:48:55.804Z",
           "job": {
             "applicationResult": "login_required",
             "context": {
@@ -524,9 +562,28 @@
               "source_url": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law"
             }
           },
-          "proofs": [],
-          "reason": "source_unavailable",
-          "sourceStatus": "attention_required"
+          "proofs": [
+            {
+              "bodyBytes": 12064,
+              "bodySha256": "7a6208b0c0c669a9a30c5fdb15e33a1590a625b38cde8acca83cb10c016b533f",
+              "checkedAt": "2026-12-16T11:48:55.800Z",
+              "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law",
+              "kind": "http_visible_text",
+              "status": 200,
+              "url": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law"
+            },
+            {
+              "bodyBytes": 1574,
+              "bodySha256": "2a632163f69fe8540d00a44f92588c9f3b96fc11e62b1845faac4348f639c98f",
+              "checkedAt": "2026-12-16T11:48:55.804Z",
+              "finalUrl": "https://whitecase.grad.allhires.com/app/",
+              "kind": "http_visible_text",
+              "status": 200,
+              "url": "https://whitecase.grad.allhires.com/app/"
+            }
+          ],
+          "reason": null,
+          "sourceStatus": "verified"
         }
       ],
       "metadata": {
@@ -543,9 +600,9 @@
       }
     }
   ],
-  "expiresAt": "2026-12-16T11:26:30.479Z",
-  "generatedAt": "2026-12-15T23:26:30.479Z",
+  "expiresAt": "2026-12-16T23:48:55.804Z",
+  "generatedAt": "2026-12-16T11:48:55.804Z",
   "publicationEnabled": false,
   "schema": "saudilaw-owner-bundle-feed/v1",
-  "sha256": "67271e1008f00ae250b3a8241f0b06c8fc549d59c64d6bea770452877f7f3a85"
+  "sha256": "8ae95909e0f338c90cbdb6cdd39c3784bc1c69aa94959fe3958b2576e94d6464"
 }
