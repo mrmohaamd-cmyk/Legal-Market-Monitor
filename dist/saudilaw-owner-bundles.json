@@ -18,8 +18,8 @@
       "members": [
         {
           "applicationResult": "login_required",
-          "checkedAt": "2026-12-18T13:00:02.342Z",
-          "expiresAt": "2026-12-19T01:00:03.600Z",
+          "checkedAt": "2026-12-18T19:51:47.719Z",
+          "expiresAt": "2026-12-19T07:51:48.809Z",
           "job": {
             "applicationResult": "login_required",
             "context": {
@@ -188,7 +188,7 @@
             {
               "bodyBytes": 8622,
               "bodySha256": "c9eaf6ed817f08d85c89291290dca01abe959d9c8245e6e679a78cc8075fd2cf",
-              "checkedAt": "2026-12-18T13:00:02.342Z",
+              "checkedAt": "2026-12-18T19:51:47.719Z",
               "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/saudi-law-trainee-program",
               "kind": "http_visible_text",
               "status": 200,
@@ -197,7 +197,7 @@
             {
               "bodyBytes": 1574,
               "bodySha256": "2a632163f69fe8540d00a44f92588c9f3b96fc11e62b1845faac4348f639c98f",
-              "checkedAt": "2026-12-18T13:00:03.319Z",
+              "checkedAt": "2026-12-18T19:51:48.484Z",
               "finalUrl": "https://whitecase.grad.allhires.com/app/",
               "kind": "http_visible_text",
               "status": 200,
@@ -209,8 +209,8 @@
         },
         {
           "applicationResult": "login_required",
-          "checkedAt": "2026-12-18T13:00:03.560Z",
-          "expiresAt": "2026-12-19T01:00:03.600Z",
+          "checkedAt": "2026-12-18T19:51:48.777Z",
+          "expiresAt": "2026-12-19T07:51:48.809Z",
           "job": {
             "applicationResult": "login_required",
             "context": {
@@ -377,7 +377,7 @@
             {
               "bodyBytes": 12064,
               "bodySha256": "7a6208b0c0c669a9a30c5fdb15e33a1590a625b38cde8acca83cb10c016b533f",
-              "checkedAt": "2026-12-18T13:00:03.560Z",
+              "checkedAt": "2026-12-18T19:51:48.777Z",
               "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law",
               "kind": "http_visible_text",
               "status": 200,
@@ -386,7 +386,7 @@
             {
               "bodyBytes": 1574,
               "bodySha256": "2a632163f69fe8540d00a44f92588c9f3b96fc11e62b1845faac4348f639c98f",
-              "checkedAt": "2026-12-18T13:00:03.564Z",
+              "checkedAt": "2026-12-18T19:51:48.780Z",
               "finalUrl": "https://whitecase.grad.allhires.com/app/",
               "kind": "http_visible_text",
               "status": 200,
@@ -398,8 +398,8 @@
         },
         {
           "applicationResult": "login_required",
-          "checkedAt": "2026-12-18T13:00:03.596Z",
-          "expiresAt": "2026-12-19T01:00:03.600Z",
+          "checkedAt": "2026-12-18T19:51:48.806Z",
+          "expiresAt": "2026-12-19T07:51:48.809Z",
           "job": {
             "applicationResult": "login_required",
             "context": {
@@ -566,7 +566,7 @@
             {
               "bodyBytes": 12064,
               "bodySha256": "7a6208b0c0c669a9a30c5fdb15e33a1590a625b38cde8acca83cb10c016b533f",
-              "checkedAt": "2026-12-18T13:00:03.596Z",
+              "checkedAt": "2026-12-18T19:51:48.806Z",
               "finalUrl": "https://www.whitecase.com/careers/locations/saudi-arabia/gcc-english-law",
               "kind": "http_visible_text",
               "status": 200,
@@ -575,7 +575,7 @@
             {
               "bodyBytes": 1574,
               "bodySha256": "2a632163f69fe8540d00a44f92588c9f3b96fc11e62b1845faac4348f639c98f",
-              "checkedAt": "2026-12-18T13:00:03.600Z",
+              "checkedAt": "2026-12-18T19:51:48.809Z",
               "finalUrl": "https://whitecase.grad.allhires.com/app/",
               "kind": "http_visible_text",
               "status": 200,
@@ -600,9 +600,9 @@
       }
     }
   ],
-  "expiresAt": "2026-12-19T01:00:03.600Z",
-  "generatedAt": "2026-12-18T13:00:03.600Z",
+  "expiresAt": "2026-12-19T07:51:48.809Z",
+  "generatedAt": "2026-12-18T19:51:48.809Z",
   "publicationEnabled": false,
   "schema": "saudilaw-owner-bundle-feed/v1",
-  "sha256": "9bca9387d865e2de66935db58e9e118a8e65bb36b6c93ca0d840c3a9412272c2"
+  "sha256": "81fd6f764f904d43de693f40f28ba6cdbb44107e72b46bc753a6ef38a8f0d313"
 }
