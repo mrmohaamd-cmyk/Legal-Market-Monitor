@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:12:10.558Z",
+  "generated_at": "2026-12-26T17:45:58.961Z",
   "verification_window_hours": 168,
   "coverage": "42-firm target registry, not an exhaustive market census or 42 fully automated vacancy feeds. Public roles require first-party verification and review. Individual verification timestamps control freshness.",
   "coverage_audit": {
@@ -368,16 +368,16 @@
       "first_seen_at": "2026-09-20T15:00:00+03:00",
       "last_verified_at": "2026-12-13T04:36:31.851Z",
       "materially_updated_at": "2026-10-29T23:18:54.239Z",
-      "status": "open",
+      "status": "verification_pending",
       "provenance_notes": "Automatic first-party route check at 2026-12-13T04:36:31.851Z. Latham requisition 11016 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed.",
       "record_kind": "recruitment_route",
-      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
+      "last_reviewed_at": "2026-12-26T17:44:46.199Z",
       "application_check": {
-        "checked_at": "2026-12-13T04:36:31.851Z",
-        "result": "login_required",
-        "note": "Latham requisition 11016 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed."
+        "checked_at": "2026-12-26T17:44:46.199Z",
+        "result": "unverified",
+        "note": "Latham source wrapper: Source request failed (TypeError): fetch failed."
       },
-      "availability_note": "Standing recruitment route; this is not confirmation of immediate headcount."
+      "availability_note": "Latham source wrapper: Source request failed (TypeError): fetch failed."
     },
     {
       "id": "latham-riyadh-trainee-associate",
@@ -419,16 +419,16 @@
       "first_seen_at": "2026-09-20T15:00:00+03:00",
       "last_verified_at": "2026-12-13T04:36:31.851Z",
       "materially_updated_at": "2026-10-29T23:18:54.239Z",
-      "status": "open",
+      "status": "verification_pending",
       "provenance_notes": "Automatic first-party route check at 2026-12-13T04:36:31.851Z. Latham requisition 11015 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed.",
       "record_kind": "recruitment_route",
-      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
+      "last_reviewed_at": "2026-12-26T17:44:46.199Z",
       "application_check": {
-        "checked_at": "2026-12-13T04:36:31.851Z",
-        "result": "login_required",
-        "note": "Latham requisition 11015 retains its reviewed general-recruitment description and Riyadh location. Its employer-provided iframe and exact Apply action reach a same-role public email/profile form. This verifies route availability, not immediate headcount. No login, consent, profile creation or application submission was performed."
+        "checked_at": "2026-12-26T17:44:46.199Z",
+        "result": "unverified",
+        "note": "Latham source wrapper: Source request failed (TypeError): fetch failed."
       },
-      "availability_note": "Standing recruitment route; this is not confirmation of immediate headcount."
+      "availability_note": "Latham source wrapper: Source request failed (TypeError): fetch failed."
     },
     {
       "id": "kirkland-riyadh-entry-level",
@@ -460,14 +460,14 @@
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-09-21T00:40:38Z",
-      "last_verified_at": "2026-12-13T04:36:31.851Z",
+      "last_verified_at": "2026-12-26T17:44:46.199Z",
       "materially_updated_at": "2026-10-29T23:18:54.239Z",
       "status": "open",
-      "provenance_notes": "Automatic first-party route check at 2026-12-13T04:36:31.851Z. The first-party Riyadh page still publishes its entry-level legal recruiting email inside the Apply Now — Entry Level card. This verifies a standing email route, not immediate headcount or mailbox delivery.",
+      "provenance_notes": "Automatic first-party route check at 2026-12-26T17:44:46.199Z. The first-party Riyadh page still publishes its entry-level legal recruiting email inside the Apply Now — Entry Level card. This verifies a standing email route, not immediate headcount or mailbox delivery.",
       "record_kind": "recruitment_route",
-      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
+      "last_reviewed_at": "2026-12-26T17:44:46.199Z",
       "application_check": {
-        "checked_at": "2026-12-13T04:36:31.851Z",
+        "checked_at": "2026-12-26T17:44:46.199Z",
         "result": "email_route",
         "note": "The first-party Riyadh page still publishes its entry-level legal recruiting email inside the Apply Now — Entry Level card. This verifies a standing email route, not immediate headcount or mailbox delivery."
       },
@@ -572,16 +572,16 @@
       "posted_at": null,
       "deadline_at": null,
       "first_seen_at": "2026-10-03T05:55:00Z",
-      "last_verified_at": "2026-12-13T04:37:57.977Z",
+      "last_verified_at": "2026-12-26T17:45:46.041Z",
       "materially_updated_at": "2026-10-03T05:55:00Z",
       "status": "open",
-      "provenance_notes": "The employer lists Student Intern (SG-JOB-2026-0002) in Riyadh. Browser checks confirmed the matching Vacancy selection, role backlink and application controls. No deadline or pay is stated. No form was submitted.",
+      "provenance_notes": "Two browser checks agreed on the Riyadh Student Intern vacancy SG-JOB-2026-0002 and its selected application form, backlink, upload and submit controls. No application was submitted.",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-12-13T13:12:10.558Z",
+      "last_reviewed_at": "2026-12-26T17:45:51.784Z",
       "application_check": {
-        "checked_at": "2026-12-13T04:37:59.220Z",
+        "checked_at": "2026-12-26T17:45:46.479Z",
         "result": "form_available",
-        "note": "The employer lists Student Intern (SG-JOB-2026-0002) in Riyadh. Browser checks confirmed the matching Vacancy selection, role backlink and application controls. No deadline or pay is stated. No form was submitted."
+        "note": "Two browser checks agreed on the Riyadh Student Intern vacancy SG-JOB-2026-0002 and its selected application form, backlink, upload and submit controls. No application was submitted."
       },
       "availability_note": null
     },
@@ -627,9 +627,9 @@
       "deadline_source_text": "Deadline passed (live portal); previously 30/10/2026, with no stated closing time or timezone",
       "provenance_notes": "Editorial review completed 2026-11-06T11:45:00Z, with first-party source retrieval and coordinated public application-entry browser checks. The first-party AllHires row for Saudi COOP Internship 2027, January 2027, now explicitly says Deadline passed. This is affirmative closure evidence. The prior published date was 30/10/2026; the exact closing time and timezone remain unknown. The record is archived as closed and its last successful open-availability verification is retained.",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-12-13T04:36:31.851Z",
+      "last_reviewed_at": "2026-12-26T17:44:46.199Z",
       "application_check": {
-        "checked_at": "2026-12-13T04:36:31.851Z",
+        "checked_at": "2026-12-26T17:44:46.199Z",
         "result": "unverified",
         "note": "The first-party portal explicitly marks Saudi COOP Internship 2027 (January 2027) “Deadline passed”. Other programmes on the page do not affect this finding."
       },
@@ -654,7 +654,7 @@
       "application_open_date": "2026-09-01",
       "deadline_at": null,
       "first_seen_at": "2026-10-03T09:27:43.979Z",
-      "last_verified_at": "2026-12-13T04:38:08.046Z",
+      "last_verified_at": "2026-12-26T17:45:55.013Z",
       "materially_updated_at": "2026-11-06T11:45:00Z",
       "status": "open",
       "id": "white-case-saudi-law-trainee-2027",
@@ -679,13 +679,13 @@
       "editorial_assessment": "A direct Saudi qualification pathway. Associate progression is conditional, not guaranteed; do not confuse it with the separate GCC English-law programme.",
       "programme_start_month": "2027-03",
       "deadline_source_text": "8 January 2027 (portal: 08/01/2027, DD/MM/YYYY; closing time and timezone not stated)",
-      "provenance_notes": "The Saudi Law Trainee Program 2027 row shows March 2027 and 8 January 2027. The portal offers public email entry. Separate inspection confirmed the programme and eligibility on the firm’s website after one automated check returned HTTP 403. No sign-in, programme selection or submission was tested.",
+      "provenance_notes": "The first eligibility request returned HTTP 403. The independent programme check confirmed the full reviewed Saudi trainee article, March 2027 intake, 8 January 2027 deadline and public email entry. No login or submission was tested.",
       "record_kind": "advertised_opening",
-      "last_reviewed_at": "2026-12-13T13:12:10.558Z",
+      "last_reviewed_at": "2026-12-26T17:45:55.735Z",
       "application_check": {
-        "checked_at": "2026-12-13T04:36:31.851Z",
+        "checked_at": "2026-12-26T17:45:55.013Z",
         "result": "login_required",
-        "note": "The Saudi Law Trainee Program 2027 row shows March 2027 and 8 January 2027. The portal offers public email entry. Separate inspection confirmed the programme and eligibility on the firm’s website after one automated check returned HTTP 403. No sign-in, programme selection or submission was tested."
+        "note": "The first eligibility request returned HTTP 403. The independent programme check confirmed the full reviewed Saudi trainee article, March 2027 intake, 8 January 2027 deadline and public email entry. No login or submission was tested."
       },
       "availability_note": null,
       "review_due_at": "2027-01-07T21:00:00.000Z"
