@@ -1,6 +1,6 @@
 {
-  "expiresAt": "2026-12-30T18:47:39.682Z",
-  "generatedAt": "2026-12-30T06:47:39.682Z",
+  "expiresAt": "2026-12-31T05:08:49.842Z",
+  "generatedAt": "2026-12-30T17:08:49.842Z",
   "jobs": [
     {
       "applicationResult": null,
@@ -151,8 +151,8 @@
     },
     {
       "applicationResult": "form_available",
-      "checkedAt": "2026-12-30T06:47:38.625Z",
-      "expiresAt": "2026-12-30T18:47:39.682Z",
+      "checkedAt": "2026-12-30T17:08:48.829Z",
+      "expiresAt": "2026-12-31T05:08:49.842Z",
       "job": {
         "applicationResult": "form_available",
         "context": {
@@ -296,7 +296,7 @@
         {
           "bodyBytes": 9452,
           "bodySha256": "6d2aff8c5fa177c4290ced066151a5fd4e1dfca66cb8541f34cabfb17a01cef9",
-          "checkedAt": "2026-12-30T06:47:38.625Z",
+          "checkedAt": "2026-12-30T17:08:48.829Z",
           "finalUrl": "https://www.segal.com.sa/en/careers/jobs/student-intern",
           "kind": "browser_dom",
           "status": 200,
@@ -305,7 +305,7 @@
         {
           "bodyBytes": 9705,
           "bodySha256": "66094bd54693dbd5f3ba306cc7a630935916b76b8402b644d52f83662dc16219",
-          "checkedAt": "2026-12-30T06:47:39.682Z",
+          "checkedAt": "2026-12-30T17:08:49.842Z",
           "finalUrl": "https://www.segal.com.sa/en/careers/apply?job=student-intern",
           "kind": "browser_dom",
           "status": 200,
@@ -318,5 +318,5 @@
   ],
   "publicationEnabled": false,
   "schema": "saudilaw-owner-job-feed/v1",
-  "sha256": "2950dafcbba4d24f686d478b749ce73633d2a22b90dcb5cb7ad7631c23d62517"
+  "sha256": "94f9e21c3ac6f306cd1351f765cf255af176fe85850dd423d74dde3abbe921f9"
 }
