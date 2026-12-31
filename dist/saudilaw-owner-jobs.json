@@ -1,6 +1,6 @@
 {
-  "expiresAt": "2026-12-31T11:45:48.069Z",
-  "generatedAt": "2026-12-30T23:45:48.069Z",
+  "expiresAt": "2026-12-31T18:46:42.462Z",
+  "generatedAt": "2026-12-31T06:46:42.462Z",
   "jobs": [
     {
       "applicationResult": null,
@@ -150,9 +150,9 @@
       "sourceStatus": "attention_required"
     },
     {
-      "applicationResult": "form_available",
-      "checkedAt": "2026-12-30T23:45:47.140Z",
-      "expiresAt": "2026-12-31T11:45:48.069Z",
+      "applicationResult": null,
+      "checkedAt": null,
+      "expiresAt": null,
       "job": {
         "applicationResult": "form_available",
         "context": {
@@ -292,31 +292,12 @@
           "source_url": "https://www.segal.com.sa/en/careers/jobs/student-intern"
         }
       },
-      "proofs": [
-        {
-          "bodyBytes": 9452,
-          "bodySha256": "6d2aff8c5fa177c4290ced066151a5fd4e1dfca66cb8541f34cabfb17a01cef9",
-          "checkedAt": "2026-12-30T23:45:47.140Z",
-          "finalUrl": "https://www.segal.com.sa/en/careers/jobs/student-intern",
-          "kind": "browser_dom",
-          "status": 200,
-          "url": "https://www.segal.com.sa/en/careers/jobs/student-intern"
-        },
-        {
-          "bodyBytes": 9705,
-          "bodySha256": "66094bd54693dbd5f3ba306cc7a630935916b76b8402b644d52f83662dc16219",
-          "checkedAt": "2026-12-30T23:45:48.069Z",
-          "finalUrl": "https://www.segal.com.sa/en/careers/apply?job=student-intern",
-          "kind": "browser_dom",
-          "status": 200,
-          "url": "https://www.segal.com.sa/en/careers/apply?job=student-intern"
-        }
-      ],
-      "reason": null,
-      "sourceStatus": "verified"
+      "proofs": [],
+      "reason": "source_unavailable",
+      "sourceStatus": "attention_required"
     }
   ],
   "publicationEnabled": false,
   "schema": "saudilaw-owner-job-feed/v1",
-  "sha256": "72badeaca545529425ee4752866589b0764f84cc4a7051a38f5e0edf5ce0f6e0"
+  "sha256": "083ec267b038c6e6d333df11eef210eecd421cd151a879985a25df5e9c5c2aa5"
 }
