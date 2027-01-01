@@ -1,6 +1,6 @@
 {
-  "expiresAt": "2027-01-01T11:44:20.923Z",
-  "generatedAt": "2026-12-31T23:44:20.923Z",
+  "expiresAt": "2027-01-01T19:12:53.285Z",
+  "generatedAt": "2027-01-01T07:12:53.285Z",
   "jobs": [
     {
       "applicationResult": null,
@@ -299,5 +299,5 @@
   ],
   "publicationEnabled": false,
   "schema": "saudilaw-owner-job-feed/v1",
-  "sha256": "63689d7960cc373502ca88905008c56eb9aa0f80a9a6fbd8dee203bbd05f6694"
+  "sha256": "c39d8031589dd019dc788e2aa112e5c6ff90be0080ab6ade05b32193151a4a3d"
 }
